@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-09-06",
-  "count": 138,
+  "generatedAt": "2026-11-04",
+  "count": 140,
   "freebies": [
     {
       "id": "sephora-beauty-insider-birthday",
@@ -297,7 +297,7 @@
       "redemptionUrl": "https://www.auntieannes.com/rewards",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-06-17"
+        "lastVerifiedAt": "2026-11-04"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -316,10 +316,10 @@
         "scope": "national"
       },
       "benefitType": "free_item",
-      "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "purchaseRequired": true,
+      "conditions": "Auntie Anne’s Rewards members must make one purchase annually to qualify for a birthday pretzel. Check the issued birthday reward for eligible pretzels and expiry. Rewards is unavailable at Auntie Anne’s/SUBWAY locations and some travel or other special venues.",
       "source": {
-        "url": "https://www.auntieannes.com/rewards"
+        "url": "https://www.auntieannes.com/contact-us/common-questions"
       }
     },
     {
@@ -543,7 +543,7 @@
     {
       "id": "einstein-bros-birthday-egg-sandwich",
       "category": "birthday_reward",
-      "title": "Free egg sandwich",
+      "title": "Birthday egg sandwich with purchase",
       "subtitle": "Purchase required",
       "brand": {
         "id": "einstein-bros",
@@ -556,10 +556,10 @@
         "signupLeadTimeDays": null,
         "signupLeadTimeAnchor": null
       },
-      "redemptionUrl": "https://www.einsteinbros.com/shmear-society-rewards/",
+      "redemptionUrl": "https://www.einsteinbros.com/rewards/",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-06-17"
+        "lastVerifiedAt": "2026-11-04"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -577,10 +577,10 @@
         "scope": "national"
       },
       "benefitType": "free_item",
-      "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "purchaseRequired": true,
+      "conditions": "Einstein Bros. Rewards members receive a birthday egg sandwich with purchase. Check the issued reward for the required purchase, eligible sandwiches, participating bakeries and expiration.",
       "source": {
-        "url": "https://www.einsteinbros.com/shmear-society-rewards/"
+        "url": "https://www.einsteinbros.com/rewards/"
       }
     },
     {
@@ -804,7 +804,7 @@
     {
       "id": "applebees-birthday-dessert",
       "category": "birthday_reward",
-      "title": "Free birthday dessert",
+      "title": "Birthday dessert with $15 purchase",
       "subtitle": "$15 purchase required",
       "brand": {
         "id": "applebees",
@@ -820,7 +820,7 @@
       "redemptionUrl": "https://www.applebees.com/en/club-applebees",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-06-17"
+        "lastVerifiedAt": "2026-11-04"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -838,8 +838,8 @@
         "scope": "national"
       },
       "benefitType": "free_item",
-      "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "purchaseRequired": true,
+      "conditions": "Join Club Applebee’s for a birthday dessert with a minimum purchase of $15. Exclusions may apply; check the birthday offer for eligible desserts, participating restaurants and expiry.",
       "source": {
         "url": "https://www.applebees.com/en/club-applebees"
       }
@@ -1023,7 +1023,7 @@
       "id": "crumbl-birthday-cookie",
       "category": "birthday_reward",
       "title": "Free Single cookie voucher",
-      "subtitle": "Silver tier required",
+      "subtitle": "Silver+ · 500 Crumbs earned this year",
       "brand": {
         "id": "crumbl",
         "name": "Crumbl Cookies",
@@ -1038,7 +1038,7 @@
       "redemptionUrl": "https://crumblcookies.com/rewards",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-06-17"
+        "lastVerifiedAt": "2026-11-04"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -1058,7 +1058,7 @@
       },
       "benefitType": "free_item",
       "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "conditions": "Birthday Free Single voucher is available at Silver status and above, not Bronze. Silver unlocks after earning 500 Crumbs in the current year. Check the voucher for eligible desserts, participating locations and redemption dates.",
       "source": {
         "url": "https://crumblcookies.com/rewards"
       }
@@ -1110,8 +1110,8 @@
     {
       "id": "smoothie-king-birthday-smoothie",
       "category": "birthday_reward",
-      "title": "Free 20oz smoothie",
-      "subtitle": "20 oz smoothie, Champion-tier reward",
+      "title": "Free birthday smoothie for Champions",
+      "subtitle": "Champion tier · 35,000 annual points",
       "brand": {
         "id": "smoothie-king",
         "name": "Smoothie King",
@@ -1123,10 +1123,10 @@
         "signupLeadTimeDays": null,
         "signupLeadTimeAnchor": null
       },
-      "redemptionUrl": "https://www.smoothieking.com/healthy-rewards",
+      "redemptionUrl": "https://www.smoothieking.com/rewards/",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-05-31"
+        "lastVerifiedAt": "2026-11-04"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -1145,10 +1145,10 @@
         "scope": "national"
       },
       "benefitType": "free_item",
-      "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "purchaseRequired": true,
+      "conditions": "Free 20 oz birthday smoothie is a Champion-tier benefit, requiring 35,000 or more Purpose Points annually. Standard Healthy Rewards members receive a $2 20 oz Smoothie Birthday Bonus instead. Check the issued reward for redemption restrictions and expiry.",
       "source": {
-        "url": "https://www.smoothieking.com/healthy-rewards"
+        "url": "https://www.smoothieking.com/rewards/"
       }
     },
     {
@@ -1198,8 +1198,8 @@
     {
       "id": "dq-birthday-blizzard",
       "category": "birthday_reward",
-      "title": "Birthday Blizzard reward",
-      "subtitle": "DQ Rewards, offer varies",
+      "title": "Birthday offer",
+      "subtitle": "Prior $1+ order within 45 days",
       "brand": {
         "id": "dq",
         "name": "Dairy Queen",
@@ -1214,7 +1214,7 @@
       "redemptionUrl": "https://www.dairyqueen.com/en-us/rewards/",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-06-17"
+        "lastVerifiedAt": "2026-11-04"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -1233,10 +1233,10 @@
         "scope": "national"
       },
       "benefitType": "variable",
-      "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "purchaseRequired": true,
+      "conditions": "Complete at least one $1 or greater order while signed into DQ Rewards in the 45 days before your birthday to qualify. Find your birthday offer in the app or on DQ.com; it lasts 7 days. The specific offer varies and is not a guaranteed free Blizzard. Participating locations only.",
       "source": {
-        "url": "https://www.dairyqueen.com/en-us/rewards/"
+        "url": "https://www.dairyqueen.com/en-us/app/faq/"
       }
     },
     {
@@ -1287,7 +1287,7 @@
       "id": "jersey-mikes-birthday-shore-points",
       "category": "birthday_reward",
       "title": "Free regular sub",
-      "subtitle": "Shore Points Rewards",
+      "subtitle": "Prior-year qualifying purchase required",
       "brand": {
         "id": "jersey-mikes",
         "name": "Jersey Mike's",
@@ -1302,7 +1302,7 @@
       "redemptionUrl": "https://www.jerseymikes.com/rewards",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-05-31"
+        "lastVerifiedAt": "2026-11-04"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -1320,10 +1320,10 @@
         "scope": "national"
       },
       "benefitType": "free_item",
-      "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "purchaseRequired": true,
+      "conditions": "MyMike’s account, birthday on file and email opt-in required. Purchase a regular or giant sub, wrap or sub bowl through your account in the 12 months before your birthday; point redemptions do not qualify. Eligible members receive 72 Shore Points on their birthday, redeemable for a regular sub, wrap or sub bowl. Add-ons cost extra.",
       "source": {
-        "url": "https://www.jerseymikes.com/rewards"
+        "url": "https://www.jerseymikes.com/rewards/terms-conditions"
       },
       "programKey": "jersey-mikes-birthday"
     },
@@ -1376,7 +1376,7 @@
       "id": "mac-birthday-gift",
       "category": "birthday_reward",
       "title": "Birthday gift bag",
-      "subtitle": "MAC Lover, all tiers",
+      "subtitle": "Silver or Gold tier required",
       "brand": {
         "id": "mac",
         "name": "MAC Cosmetics",
@@ -1391,7 +1391,7 @@
       "redemptionUrl": "https://www.maccosmetics.com/mac-lover",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-06-17"
+        "lastVerifiedAt": "2026-11-04"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -1411,10 +1411,10 @@
         "scope": "national"
       },
       "benefitType": "variable",
-      "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "purchaseRequired": true,
+      "conditions": "Birthday gift bag for MAC Lover Silver and Gold members only; not available at Bronze. Silver requires $150–$499 annual spending and Gold $500 or more. Check your issued offer for gift availability, redemption instructions and expiry.",
       "source": {
-        "url": "https://www.maccosmetics.com/mac-lover"
+        "url": "https://www.maccosmetics.com/pages/mac-lover"
       }
     },
     {
@@ -1639,15 +1639,15 @@
     {
       "id": "dsw-birthday-reward",
       "category": "birthday_reward",
-      "title": "$5 birthday reward",
-      "subtitle": "DSW VIP Club",
+      "title": "Birthday bonus reward",
+      "subtitle": "Prior $1+ account purchase required",
       "brand": {
         "id": "dsw",
         "name": "DSW",
         "color": "#E4002B",
         "logoUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/logos/dsw.png"
       },
-      "valueCents": 500,
+      "valueCents": null,
       "birthday": {
         "signupLeadTimeDays": null,
         "signupLeadTimeAnchor": null
@@ -1655,7 +1655,7 @@
       "redemptionUrl": "https://www.dsw.com/vip",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-05-31"
+        "lastVerifiedAt": "2026-11-04"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -1674,10 +1674,10 @@
         "scope": "national"
       },
       "benefitType": "variable",
-      "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "purchaseRequired": true,
+      "conditions": "DSW VIP members must have made a prior account-linked purchase of at least $1 to receive a birthday bonus reward. Check the issued birthday reward for its amount, eligible purchases and expiry; the current general terms do not guarantee a fixed $5 value.",
       "source": {
-        "url": "https://www.dsw.com/vip"
+        "url": "https://www.dsw.com/legal/rewards-terms"
       }
     },
     {
@@ -3009,8 +3009,8 @@
     {
       "id": "cold-stone-signup-bogo",
       "category": "signup_bonus",
-      "title": "BOGO free Creation + 25 bonus points",
-      "subtitle": "My Cold Stone Club",
+      "title": "Welcome BOGO Creation + 25 points",
+      "subtitle": "Buy one, get one free · new members",
       "brand": {
         "id": "cold-stone",
         "name": "Cold Stone Creamery",
@@ -3025,7 +3025,7 @@
       "redemptionUrl": "https://www.coldstonecreamery.com/mycsc/index.html",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-05-31"
+        "lastVerifiedAt": "2026-11-04"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -3042,12 +3042,13 @@
       "geo": {
         "scope": "national"
       },
-      "benefitType": "points",
-      "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "benefitType": "discount",
+      "purchaseRequired": true,
+      "conditions": "Register a My Cold Stone Club Rewards account for a welcome buy-one-get-one-free Creation offer and 25 bonus points. Purchase one Creation to redeem the BOGO; this is not a standalone free ice cream. Participating locations; check the issued coupon for eligible sizes and expiry. One offer per transaction.",
       "source": {
-        "url": "https://www.coldstonecreamery.com/mycsc/index.html"
-      }
+        "url": "https://www.coldstonecreamery.com/mycsc/"
+      },
+      "programKey": "cold-stone-signup"
     },
     {
       "id": "bbw-signup-coupon",
@@ -3444,7 +3445,7 @@
       "id": "jersey-mikes-birthday-sub",
       "category": "birthday_reward",
       "title": "Free birthday sub",
-      "subtitle": "Prior sub purchase required",
+      "subtitle": "Prior-year qualifying purchase required",
       "brand": {
         "id": "jersey-mikes",
         "name": "Jersey Mike's",
@@ -3459,7 +3460,7 @@
       "redemptionUrl": "https://www.jerseymikes.com/my-mikes",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-06-17"
+        "lastVerifiedAt": "2026-11-04"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -3477,10 +3478,10 @@
         "scope": "national"
       },
       "benefitType": "free_item",
-      "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "purchaseRequired": true,
+      "conditions": "MyMike’s account, birthday on file and email opt-in required. Purchase a regular or giant sub, wrap or sub bowl through your account in the 12 months before your birthday; point redemptions do not qualify. Eligible members receive 72 Shore Points on their birthday, redeemable for a regular sub, wrap or sub bowl. Add-ons cost extra.",
       "source": {
-        "url": "https://www.jerseymikes.com/my-mikes"
+        "url": "https://www.jerseymikes.com/rewards/terms-conditions"
       },
       "programKey": "jersey-mikes-birthday"
     },
@@ -4127,8 +4128,8 @@
     {
       "id": "noodles-signup-entree",
       "category": "signup_bonus",
-      "title": "Free entree on signup",
-      "subtitle": "After first $10 order",
+      "title": "Free entrée after a $10 order",
+      "subtitle": "New members · first order within 30 days",
       "brand": {
         "id": "noodles",
         "name": "Noodles & Company",
@@ -4143,7 +4144,7 @@
       "redemptionUrl": "https://www.noodles.com/rewards",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-06-17"
+        "lastVerifiedAt": "2026-11-04"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -4161,10 +4162,10 @@
         "scope": "national"
       },
       "benefitType": "free_item",
-      "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "purchaseRequired": true,
+      "conditions": "New members must make one $10 purchase, excluding tax, gratuity and fees, through their Rewards account within 30 days of joining. Receive a free regular entrée reward, valid for 30 days after issue. Priced extras and proteins are excluded; cannot combine offers. Allow up to 2 hours for the reward.",
       "source": {
-        "url": "https://www.noodles.com/rewards"
+        "url": "https://www.noodles.com/app-termsandconditions"
       }
     },
     {
@@ -4256,8 +4257,8 @@
     {
       "id": "cold-stone-signup-creation",
       "category": "signup_bonus",
-      "title": "Free Creation on signup",
-      "subtitle": "My Cold Stone Club",
+      "title": "Welcome BOGO Creation + 25 points",
+      "subtitle": "Buy one, get one free · new members",
       "brand": {
         "id": "cold-stone",
         "name": "Cold Stone Creamery",
@@ -4272,7 +4273,7 @@
       "redemptionUrl": "https://www.coldstonecreamery.com/mycsc/",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-05-31"
+        "lastVerifiedAt": "2026-11-04"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -4288,18 +4289,19 @@
       "geo": {
         "scope": "national"
       },
-      "benefitType": "free_item",
-      "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "benefitType": "discount",
+      "purchaseRequired": true,
+      "conditions": "Register a My Cold Stone Club Rewards account for a welcome buy-one-get-one-free Creation offer and 25 bonus points. Purchase one Creation to redeem the BOGO; this is not a standalone free ice cream. Participating locations; check the issued coupon for eligible sizes and expiry. One offer per transaction.",
       "source": {
         "url": "https://www.coldstonecreamery.com/mycsc/"
-      }
+      },
+      "programKey": "cold-stone-signup"
     },
     {
       "id": "rei-coop-membership-bonus",
       "category": "signup_bonus",
       "title": "$30 bonus card with REI membership",
-      "subtitle": "REI Co-op Membership",
+      "subtitle": "$30 membership + $50 merchandise · ends Nov 12",
       "brand": {
         "id": "rei",
         "name": "REI Co-op",
@@ -4314,7 +4316,7 @@
       "redemptionUrl": "https://www.rei.com/membership",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-05-31"
+        "lastVerifiedAt": "2026-11-04"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -4330,12 +4332,13 @@
       "geo": {
         "scope": "national"
       },
-      "benefitType": "variable",
-      "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "benefitType": "discount",
+      "purchaseRequired": true,
+      "conditions": "New members must buy a $30 lifetime membership and at least $50 of eligible merchandise, after discounts and excluding the membership cost, in the same transaction by November 12, 2026, 11:59 PM Pacific. Receive one $30 single-use bonus card for a future purchase, valid 30 days after issue. Membership is nonrefundable; exclusions apply.",
       "source": {
-        "url": "https://www.rei.com/membership"
-      }
+        "url": "https://www.rei.com/membership/member-thanks"
+      },
+      "expiresAt": "2026-11-12"
     },
     {
       "id": "bojangles-signup-tea",
@@ -5850,7 +5853,7 @@
       "id": "mcdonalds-weekly-fries-2026",
       "category": "ongoing_offer",
       "title": "Medium fries with a $1+ purchase",
-      "subtitle": "Once weekly · ends October 4",
+      "subtitle": "Once weekly · ends December 31",
       "brand": {
         "id": "mcdonalds",
         "name": "McDonald's",
@@ -5860,7 +5863,7 @@
       "redemptionUrl": "https://www.mcdonalds.com/us/en-us/deals.html",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-09-06"
+        "lastVerifiedAt": "2026-11-04"
       },
       "addedAt": "2026-09-06",
       "tags": [
@@ -5872,13 +5875,97 @@
       "claimType": "app",
       "benefitType": "free_item",
       "purchaseRequired": true,
-      "conditions": "Use the McDonald’s app and opt in to Rewards. Medium fries with a $1 minimum purchase, excluding tax, once per week through October 4, 2026 at participating U.S. restaurants. Excludes McDelivery. Check the app for your next available reward; Freebird does not determine the weekly reset.",
+      "conditions": "Medium fries with a $1 minimum purchase, excluding tax, once per week through December 31, 2026. Use the McDonald’s app and opt in to Rewards. Participating U.S. restaurants; excludes McDelivery. Check the app for your next available reward.",
       "source": {
         "url": "https://www.mcdonalds.com/us/en-us/deals.html"
       },
-      "expiresAt": "2026-10-04",
+      "expiresAt": "2026-12-31",
       "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/mcdonalds-weekly-fries-2026-e869b85c2d7a.jpg"
+    },
+    {
+      "id": "subway-sandwich-day-bogo-2026",
+      "category": "free_event",
+      "title": "Buy a Footlong, get one free",
+      "subtitle": "Sub Club · app/online · ends Nov 8",
+      "brand": {
+        "id": "subway",
+        "name": "Subway",
+        "color": "#008C15",
+        "logoUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/logos/subway.png"
+      },
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/images/subway-birthday-cookie.jpg",
+      "redemptionUrl": "https://www.subway.com/en-us/rewards",
+      "valueCents": null,
+      "verification": {
+        "status": "published",
+        "lastVerifiedAt": "2026-11-04"
+      },
+      "addedAt": "2026-11-04",
+      "tags": [
+        "event",
+        "limited-time"
+      ],
+      "claimType": "app",
+      "benefitType": "discount",
+      "purchaseRequired": true,
+      "conditions": "Sub Club members: buy one Footlong and get one of equal or lesser price free, October 27–November 8, 2026. App/online orders at participating U.S. restaurants only. Offer loads to new and existing members’ wallets. Excludes Fresh Fit, 5 Meat Italian and Big Hot Pastrami. Add-ons and tax extra; one use per order; cannot combine offers.",
+      "startsAt": "2026-10-27",
+      "expiresAt": "2026-11-08",
+      "eventDate": "2026-10-27",
+      "programKey": "subway-sandwich-day-bogo-2026",
+      "source": {
+        "url": "https://newsroom.subway.com/2026-10-21-Subway-R-Moves-Up-National-Sandwich-Day-to-Tuesday,-Oct-27-and-Brings-Back-the-Fritos-R-Chicken-Enchilada-Sub"
+      },
+      "availability": {
+        "type": "limited_time",
+        "isRecurring": false
+      },
+      "geo": {
+        "scope": "national"
+      }
+    },
+    {
+      "id": "chilis-veterans-day-meal-2026",
+      "category": "free_event",
+      "title": "Veterans & military: free meal",
+      "subtitle": "November 11 only · eligible guests · dine-in",
+      "brand": {
+        "id": "chilis",
+        "name": "Chili's",
+        "color": "#B3282D",
+        "logoUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/logos/chilis.png"
+      },
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/burger-king-birthday-6f51a79c9dea.jpg",
+      "redemptionUrl": "https://www.chilis.com/restaurant-events/veterans-day",
+      "valueCents": null,
+      "verification": {
+        "status": "published",
+        "lastVerifiedAt": "2026-11-04"
+      },
+      "addedAt": "2026-11-04",
+      "tags": [
+        "event",
+        "limited-time"
+      ],
+      "claimType": "app",
+      "benefitType": "free_item",
+      "purchaseRequired": false,
+      "conditions": "Veterans and active-duty military only. Free selected entrée on November 11, 2026, dine-in at participating Chili’s restaurants. Limited menu; no substitutions or combined offers. Beverages and gratuity excluded. Call your restaurant ahead with eligibility or redemption questions.",
+      "startsAt": "2026-11-11",
+      "expiresAt": "2026-11-11",
+      "eventDate": "2026-11-11",
+      "programKey": "chilis-veterans-day-meal-2026",
+      "source": {
+        "url": "https://www.chilis.com/restaurant-events/veterans-day"
+      },
+      "availability": {
+        "type": "limited_time",
+        "isRecurring": false
+      },
+      "geo": {
+        "scope": "national"
+      }
     }
   ],
-  "revision": 4
+  "revision": 5
 }
