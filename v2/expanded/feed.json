@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-04",
-  "count": 150,
+  "generatedAt": "2026-12-19",
+  "count": 155,
   "freebies": [
     {
       "id": "sephora-beauty-insider-birthday",
@@ -351,7 +351,7 @@
         "birthday"
       ],
       "claimType": "app",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/images/wetzels-birthday-pretzel.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/wetzels-birthday-pretzel-4ad8629a2b62.jpg",
       "availability": {
         "type": "ongoing",
         "isRecurring": true
@@ -395,7 +395,7 @@
         "birthday"
       ],
       "claimType": "app",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/images/caribou-birthday-drink.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/caribou-birthday-drink-6abb8b037243.jpg",
       "availability": {
         "type": "ongoing",
         "isRecurring": true
@@ -439,7 +439,7 @@
         "birthday"
       ],
       "claimType": "app",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/images/coffee-bean-birthday-drink.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/coffee-bean-birthday-drink-3797e1d900aa.jpg",
       "availability": {
         "type": "ongoing",
         "isRecurring": true
@@ -847,8 +847,8 @@
     {
       "id": "chilis-birthday-dessert",
       "category": "birthday_reward",
-      "title": "Free birthday dessert",
-      "subtitle": "My Chili's Rewards",
+      "title": "Birthday dessert with a $5+ order",
+      "subtitle": "My Chili’s Rewards · 10 days to redeem",
       "brand": {
         "id": "chilis",
         "name": "Chili's",
@@ -863,7 +863,7 @@
       "redemptionUrl": "https://www.chilis.com/rewards",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-06-17"
+        "lastVerifiedAt": "2026-12-19"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -882,10 +882,10 @@
         "scope": "national"
       },
       "benefitType": "free_item",
-      "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "purchaseRequired": true,
+      "conditions": "Spend at least $5 on food or drinks at a participating U.S. location, excluding tax, tips and donations. Use your birthday dessert reward within 10 days of issue. Check your account before ordering.",
       "source": {
-        "url": "https://www.chilis.com/rewards"
+        "url": "https://www.chilis.com/register/termsandconditions"
       }
     },
     {
@@ -1948,7 +1948,7 @@
       "id": "amc-birthday-popcorn",
       "category": "birthday_reward",
       "title": "Free large birthday popcorn",
-      "subtitle": "AMC Stubs",
+      "subtitle": "Join 30 days before your birthday month",
       "brand": {
         "id": "amc",
         "name": "AMC Theatres",
@@ -1957,13 +1957,13 @@
       },
       "valueCents": 1099,
       "birthday": {
-        "signupLeadTimeDays": null,
-        "signupLeadTimeAnchor": null
+        "signupLeadTimeDays": 30,
+        "signupLeadTimeAnchor": "birthday_month_start"
       },
       "redemptionUrl": "https://www.amctheatres.com/amcstubs",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-05-31"
+        "lastVerifiedAt": "2026-12-19"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -1983,9 +1983,9 @@
       },
       "benefitType": "free_item",
       "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "conditions": "Enroll in AMC Stubs and add your birthday at least 30 days before the first day of your birthday month. The large popcorn loads on the first of that month. Scan your membership at the theater or order ahead. A-List, Premiere and Premiere GO! also include a large fountain drink.",
       "source": {
-        "url": "https://www.amctheatres.com/amcstubs"
+        "url": "https://www.amctheatres.com/faqs/amc-stubs"
       }
     },
     {
@@ -2837,29 +2837,29 @@
     {
       "id": "panera-signup-free-pastry",
       "category": "signup_bonus",
-      "title": "Free pastry on signup",
-      "subtitle": "MyPanera",
+      "title": "500 points with a qualifying purchase",
+      "subtitle": "New MyPanera members · order within 14 days",
       "brand": {
         "id": "panera",
         "name": "Panera",
         "color": "#619B41",
         "logoUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/logos/panera.png"
       },
-      "valueCents": 379,
+      "valueCents": null,
       "birthday": {
         "signupLeadTimeDays": null,
         "signupLeadTimeAnchor": null
       },
-      "redemptionUrl": "https://www.panerabread.com/en-us/mypanera/sign-up-with-mypanera.html",
+      "redemptionUrl": "https://www.panerabread.com/en-us/mypanera/meet-mypanera.html",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-05-31"
+        "lastVerifiedAt": "2026-12-19"
       },
       "addedAt": "2026-05-31",
       "tags": [
         "signup-bonus",
         "bakery",
-        "free-item"
+        "points"
       ],
       "claimType": "signup",
       "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/images/panera-signup-free-pastry.jpg",
@@ -2870,11 +2870,11 @@
       "geo": {
         "scope": "national"
       },
-      "benefitType": "free_item",
-      "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "benefitType": "points",
+      "purchaseRequired": true,
+      "conditions": "Make a qualifying food or drink purchase within 14 days of joining MyPanera at a participating U.S. cafe. Use your account. Points post within 24 hours of fulfillment. Excludes catering, third-party orders, gift cards, subscriptions, grocery products and other offers.",
       "source": {
-        "url": "https://www.panerabread.com/en-us/mypanera/sign-up-with-mypanera.html"
+        "url": "https://www.panerabread.com/en-us/legal/terms-of-use.html"
       }
     },
     {
@@ -2966,15 +2966,15 @@
     {
       "id": "bww-signup-free-burger",
       "category": "signup_bonus",
-      "title": "Free burger, $15+ purchase",
-      "subtitle": "Blazin' Rewards",
+      "title": "6 wings with a $15+ order",
+      "subtitle": "Welcome reward · valid for two weeks",
       "brand": {
         "id": "bww",
         "name": "Buffalo Wild Wings",
         "color": "#FFC72C",
         "logoUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/logos/bww.png"
       },
-      "valueCents": 1299,
+      "valueCents": null,
       "birthday": {
         "signupLeadTimeDays": null,
         "signupLeadTimeAnchor": null
@@ -2982,7 +2982,7 @@
       "redemptionUrl": "https://www.buffalowildwings.com/rewards/",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-05-31"
+        "lastVerifiedAt": "2026-12-19"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -2991,7 +2991,7 @@
         "free-item"
       ],
       "claimType": "signup",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/images/bww-signup-free-burger.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/images/buffalo-wild-wings-birthday-wings.jpg",
       "availability": {
         "type": "ongoing",
         "isRecurring": false
@@ -3000,8 +3000,8 @@
         "scope": "national"
       },
       "benefitType": "free_item",
-      "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "purchaseRequired": true,
+      "conditions": "Join Buffalo Wild Wings Rewards and look for the welcome offer in your account. Order at least $15 to get six wings at participating locations. Use within two weeks. Check the offer for eligible wings and extras.",
       "source": {
         "url": "https://www.buffalowildwings.com/rewards/"
       }
@@ -3488,8 +3488,8 @@
     {
       "id": "firehouse-subs-birthday-sub",
       "category": "birthday_reward",
-      "title": "Free medium sub",
-      "subtitle": "With any purchase",
+      "title": "Birthday sub with any purchase",
+      "subtitle": "Recent order required · three days to redeem",
       "brand": {
         "id": "firehouse-subs",
         "name": "Firehouse Subs",
@@ -3501,10 +3501,10 @@
         "signupLeadTimeDays": null,
         "signupLeadTimeAnchor": null
       },
-      "redemptionUrl": "https://www.firehousesubs.com/firehouse-rewards",
+      "redemptionUrl": "https://www.firehousesubs.com/rewards/birthday",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-06-17"
+        "lastVerifiedAt": "2026-12-19"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -3522,10 +3522,10 @@
         "scope": "national"
       },
       "benefitType": "free_item",
-      "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "purchaseRequired": true,
+      "conditions": "Your most recent order must be over $1, placed in the last six months and linked to your account online or your phone number in the restaurant. Buy any item to get a medium sub online or in the restaurant the day before, on or the day after your birthday.",
       "source": {
-        "url": "https://www.firehousesubs.com/firehouse-rewards"
+        "url": "https://www.firehousesubs.com/rewards/birthday"
       }
     },
     {
@@ -3556,7 +3556,7 @@
         "birthday"
       ],
       "claimType": "app",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/images/jimmy-johns-birthday-sandwich.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/jimmy-johns-birthday-sandwich-4a8189a5bf16.jpg",
       "availability": {
         "type": "ongoing",
         "isRecurring": true
@@ -3726,7 +3726,7 @@
         "birthday"
       ],
       "claimType": "app",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/images/moes-birthday-burrito.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/moes-birthday-burrito-c69600acdf1e.jpg",
       "availability": {
         "type": "ongoing",
         "isRecurring": true
@@ -3812,7 +3812,7 @@
         "birthday"
       ],
       "claimType": "app",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/images/noodles-birthday-dessert.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/noodles-birthday-dessert-089a91badbe5.jpg",
       "availability": {
         "type": "ongoing",
         "isRecurring": true
@@ -4086,8 +4086,8 @@
     {
       "id": "target-circle-birthday",
       "category": "birthday_reward",
-      "title": "Birthday gift",
-      "subtitle": "Birthday surprise varies",
+      "title": "5% off a birthday purchase",
+      "subtitle": "Target Circle · valid for 30 days",
       "brand": {
         "id": "target",
         "name": "Target",
@@ -4102,7 +4102,7 @@
       "redemptionUrl": "https://www.target.com/circle",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-06-17"
+        "lastVerifiedAt": "2026-12-19"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -4118,11 +4118,11 @@
       "geo": {
         "scope": "national"
       },
-      "benefitType": "variable",
-      "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "benefitType": "discount",
+      "purchaseRequired": true,
+      "conditions": "Add your birth date to Target Circle. The 5% discount arrives on your birthday, including for same-day enrollment. Use it on a future purchase within 30 days. Find it in Wallet in the Target app or on your Circle dashboard. Restrictions apply.",
       "source": {
-        "url": "https://www.target.com/circle"
+        "url": "https://www.target.com/help/article/000071290"
       }
     },
     {
@@ -4300,8 +4300,8 @@
     {
       "id": "rei-coop-membership-bonus",
       "category": "signup_bonus",
-      "title": "$30 bonus card with REI membership",
-      "subtitle": "$30 membership + $50 merchandise · ends Nov 12",
+      "title": "$30 bonus card for joining REI",
+      "subtitle": "New $30 membership + $50 in gear · ends Jan 4",
       "brand": {
         "id": "rei",
         "name": "REI Co-op",
@@ -4316,7 +4316,7 @@
       "redemptionUrl": "https://www.rei.com/membership",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-11-04"
+        "lastVerifiedAt": "2026-12-19"
       },
       "addedAt": "2026-05-31",
       "tags": [
@@ -4334,11 +4334,11 @@
       },
       "benefitType": "discount",
       "purchaseRequired": true,
-      "conditions": "New members must buy a $30 lifetime membership and at least $50 of eligible merchandise, after discounts and excluding the membership cost, in the same transaction by November 12, 2026, 11:59 PM Pacific. Receive one $30 single-use bonus card for a future purchase, valid 30 days after issue. Membership is nonrefundable; exclusions apply.",
+      "conditions": "Buy a $30 lifetime membership and at least $50 of eligible merchandise in one transaction by January 4, 2027 at 11:59 p.m. Pacific. The $50 is after discounts, before tax and excludes membership. Use the bonus card once on a future qualifying purchase. In-store cards activate the next day and expire January 15 at 11:59 p.m. Pacific. For digital cards, use the expiry in your email. Membership is nonrefundable. Exclusions apply.",
       "source": {
         "url": "https://www.rei.com/membership/member-thanks"
       },
-      "expiresAt": "2026-11-12"
+      "expiresAt": "2027-01-04"
     },
     {
       "id": "bojangles-signup-tea",
@@ -4870,7 +4870,7 @@
       "id": "cvs-birthday-extrabucks",
       "category": "birthday_reward",
       "title": "$3 ExtraBucks reward",
-      "subtitle": "CVS ExtraCare, 30-day redemption",
+      "subtitle": "ExtraCare · opt in four weeks ahead",
       "brand": {
         "id": "cvs",
         "name": "CVS",
@@ -4879,13 +4879,13 @@
       },
       "valueCents": 300,
       "birthday": {
-        "signupLeadTimeDays": null,
-        "signupLeadTimeAnchor": null
+        "signupLeadTimeDays": 28,
+        "signupLeadTimeAnchor": "birthday_date"
       },
       "redemptionUrl": "https://www.cvs.com/extracare/overview",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-06-03"
+        "lastVerifiedAt": "2026-12-19"
       },
       "addedAt": "2026-06-03",
       "tags": [
@@ -4904,9 +4904,9 @@
       },
       "benefitType": "variable",
       "purchaseRequired": null,
-      "conditions": "Check your account offer for purchase requirements, eligible locations and expiry before visiting.",
+      "conditions": "Keep your ExtraCare account active. Add your birthday and opt in to CVS email, text or app notifications at least four weeks before your birthday. Use your $3 ExtraBucks reward in store or online within 30 days. One per calendar year.",
       "source": {
-        "url": "https://www.cvs.com/extracare/overview"
+        "url": "https://www.cvs.com/extracare/free/terms"
       }
     },
     {
@@ -5277,7 +5277,7 @@
         "birthday",
         "desserts"
       ],
-      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/andys-birthday-b8c6351bbb80.jpg"
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/andys-birthday-81e72ca1b934.jpg"
     },
     {
       "id": "famous-footwear-birthday",
@@ -5327,11 +5327,11 @@
       },
       "addedAt": "2026-09-06",
       "isEditorsPick": false,
-      "title": "Birthday gift with $45 order",
-      "subtitle": "Birthday reward",
+      "title": "Birthday gift with a $55+ order",
+      "subtitle": "Clinique+ Rewards · birthday month",
       "benefitType": "free_item",
       "purchaseRequired": true,
-      "conditions": "Smart Rewards; birthday month; use emailed offer code while logged in; product varies.",
+      "conditions": "Add your birth date to your profile, then sign in to Clinique.com during your birthday month. Spend at least $55 on eligible products and apply the gift from your loyalty page or cart. One gift per member each year.",
       "valueCents": null,
       "birthday": {
         "signupLeadTimeDays": null,
@@ -5339,11 +5339,11 @@
       },
       "redemptionUrl": "https://www.clinique.com/smartrewards",
       "source": {
-        "url": "https://www.clinique.com/smartrewards"
+        "url": "https://www.clinique.com/pages/loyalty"
       },
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-09-06"
+        "lastVerifiedAt": "2026-12-19"
       },
       "claimType": "birthday",
       "tags": [
@@ -5351,7 +5351,7 @@
         "beauty",
         "shopping"
       ],
-      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/clinique-birthday-93d38c7ef708.jpg"
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/clinique-birthday-3ea535de5d4e.jpg"
     },
     {
       "id": "bareminerals-birthday",
@@ -5853,7 +5853,7 @@
       "id": "mcdonalds-weekly-fries-2026",
       "category": "ongoing_offer",
       "title": "Medium fries with a $1+ purchase",
-      "subtitle": "Once weekly · ends December 31",
+      "subtitle": "Once a week · through March 31, 2027",
       "brand": {
         "id": "mcdonalds",
         "name": "McDonald's",
@@ -5863,7 +5863,7 @@
       "redemptionUrl": "https://www.mcdonalds.com/us/en-us/deals.html",
       "verification": {
         "status": "published",
-        "lastVerifiedAt": "2026-11-04"
+        "lastVerifiedAt": "2026-12-19"
       },
       "addedAt": "2026-09-06",
       "tags": [
@@ -5875,11 +5875,11 @@
       "claimType": "app",
       "benefitType": "free_item",
       "purchaseRequired": true,
-      "conditions": "Medium fries with a $1 minimum purchase, excluding tax, once per week through December 31, 2026. Use the McDonald’s app and opt in to Rewards. Participating U.S. restaurants; excludes McDelivery. Check the app for your next available reward.",
+      "conditions": "Get medium fries once a week with a $1 minimum purchase before tax through March 31, 2027. Opt in to Rewards and use the app at participating U.S. restaurants. McDelivery orders are excluded.",
       "source": {
         "url": "https://www.mcdonalds.com/us/en-us/deals.html"
       },
-      "expiresAt": "2026-12-31",
+      "expiresAt": "2027-03-31",
       "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/mcdonalds-weekly-fries-2026-e869b85c2d7a.jpg"
     },
     {
@@ -5893,7 +5893,7 @@
         "color": "#008C15",
         "logoUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/logos/subway.png"
       },
-      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/images/subway-birthday-cookie.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/subway-sandwich-day-bogo-2026-d2eeb2287722.jpg",
       "redemptionUrl": "https://www.subway.com/en-us/rewards",
       "valueCents": null,
       "verification": {
@@ -5960,6 +5960,210 @@
       },
       "availability": {
         "type": "limited_time",
+        "isRecurring": false
+      },
+      "geo": {
+        "scope": "national"
+      }
+    },
+    {
+      "id": "mcdonalds-first-fries",
+      "programKey": "mcdonalds-first-fries",
+      "category": "signup_bonus",
+      "brand": {
+        "id": "mcdonalds",
+        "name": "McDonald's",
+        "color": "#FFC72C",
+        "logoUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/logos/mcdonalds.png"
+      },
+      "title": "Large fries with first $1+ order",
+      "subtitle": "First-time app users · Rewards required",
+      "conditions": "Opt in to MyMcDonald’s Rewards in the app. Allow up to 48 hours for the deal to appear before placing your first order. Spend at least $1 before tax at a participating restaurant. Use once by the last day of the month shown in your deals.",
+      "benefitType": "free_item",
+      "purchaseRequired": true,
+      "valueCents": null,
+      "claimType": "app",
+      "tags": [
+        "signup-bonus",
+        "fries",
+        "snacks",
+        "app"
+      ],
+      "source": {
+        "url": "https://www.mcdonalds.com/us/en-us/deals.html"
+      },
+      "redemptionUrl": "https://www.mcdonalds.com/us/en-us/deals.html",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/mcdonalds-first-fries-f92fdb68cd4a.jpg",
+      "addedAt": "2026-12-19",
+      "verification": {
+        "status": "published",
+        "lastVerifiedAt": "2026-12-19"
+      },
+      "availability": {
+        "type": "ongoing",
+        "isRecurring": false
+      },
+      "geo": {
+        "scope": "national"
+      }
+    },
+    {
+      "id": "starbucks-mod-monday",
+      "programKey": "starbucks-mod-monday",
+      "category": "ongoing_offer",
+      "brand": {
+        "id": "starbucks",
+        "name": "Starbucks",
+        "color": "#00704A",
+        "logoUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/logos/starbucks.png"
+      },
+      "title": "Drink customization up to $2",
+      "subtitle": "Free Mod Mondays · once a month",
+      "conditions": "On one Monday each month chosen by Starbucks, Rewards members can add one customization worth up to $2 before tax to a drink. Select the coupon at checkout or mention it to your barista. Other Rewards cannot be combined with this offer.",
+      "benefitType": "upgrade",
+      "purchaseRequired": true,
+      "valueCents": null,
+      "claimType": "app",
+      "tags": [
+        "coffee",
+        "drinks",
+        "monthly",
+        "app"
+      ],
+      "source": {
+        "url": "https://www.starbucks.com/terms/rewards"
+      },
+      "redemptionUrl": "https://www.starbucks.com/rewards",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/starbucks-mod-monday-69acded65e06.jpg",
+      "addedAt": "2026-12-19",
+      "verification": {
+        "status": "published",
+        "lastVerifiedAt": "2026-12-19"
+      },
+      "availability": {
+        "type": "ongoing",
+        "isRecurring": true
+      },
+      "geo": {
+        "scope": "national"
+      }
+    },
+    {
+      "id": "chilis-chips-salsa",
+      "programKey": "chilis-chips-salsa",
+      "category": "ongoing_offer",
+      "brand": {
+        "id": "chilis",
+        "name": "Chili's",
+        "color": "#B3282D",
+        "logoUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/logos/chilis.png"
+      },
+      "title": "Chips and salsa with a $5+ order",
+      "subtitle": "My Chili’s Rewards · every eligible visit",
+      "conditions": "Join My Chili’s Rewards before ordering. Spend at least $5 on food or drinks at a participating U.S. restaurant, excluding tax, tips and donations. Apply the reward from your account on each eligible visit. A benefit cannot be used in the transaction that earns it.",
+      "benefitType": "free_item",
+      "purchaseRequired": true,
+      "valueCents": null,
+      "claimType": "app",
+      "tags": [
+        "chips",
+        "salsa",
+        "casual",
+        "app"
+      ],
+      "source": {
+        "url": "https://www.chilis.com/register/termsandconditions"
+      },
+      "redemptionUrl": "https://www.chilis.com/rewards",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/chilis-chips-salsa-3d80083a59d3.jpg",
+      "addedAt": "2026-12-19",
+      "verification": {
+        "status": "published",
+        "lastVerifiedAt": "2026-12-19"
+      },
+      "availability": {
+        "type": "ongoing",
+        "isRecurring": true
+      },
+      "geo": {
+        "scope": "national"
+      }
+    },
+    {
+      "id": "carvel-welcome-sundae",
+      "programKey": "carvel-welcome-sundae",
+      "category": "signup_bonus",
+      "brand": {
+        "id": "carvel",
+        "name": "Carvel",
+        "color": "#003DA5",
+        "logoUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/logos/carvel.png"
+      },
+      "title": "Buy one sundae, get one free",
+      "subtitle": "Carvel Fan Club · welcome offer",
+      "conditions": "Join the Carvel Fan Club to receive a one-time welcome offer. Buy one eligible sundae to get a second one free. Check your coupon for sizes, participating shops and expiration. This is separate from the birthday reward.",
+      "benefitType": "discount",
+      "purchaseRequired": true,
+      "valueCents": null,
+      "claimType": "signup",
+      "tags": [
+        "signup-bonus",
+        "ice-cream",
+        "dessert",
+        "bogo"
+      ],
+      "source": {
+        "url": "https://www.carvel.com/join-fudgie-fanatics"
+      },
+      "redemptionUrl": "https://www.carvel.com/join-fudgie-fanatics",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/carvel-welcome-sundae-d704cfa9cbdd.jpg",
+      "addedAt": "2026-12-19",
+      "verification": {
+        "status": "published",
+        "lastVerifiedAt": "2026-12-19"
+      },
+      "availability": {
+        "type": "ongoing",
+        "isRecurring": false
+      },
+      "geo": {
+        "scope": "national"
+      }
+    },
+    {
+      "id": "cinnabon-welcome-bonbites",
+      "programKey": "cinnabon-welcome-bonbites",
+      "category": "signup_bonus",
+      "brand": {
+        "id": "cinnabon",
+        "name": "Cinnabon",
+        "color": "#0072CE",
+        "logoUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/logos/cinnabon.png"
+      },
+      "title": "4 BonBites or a MiniBon with purchase",
+      "subtitle": "Cinnabon Rewards · valid for 14 days",
+      "conditions": "Join online or in the app. Apply your reward at checkout with any purchase for four Original BonBites or one MiniBon. Use once within 14 days of issue at participating bakeries, in the app or online. Excludes caramel pecan and chocolate varieties, other offers and third-party delivery. Taxes and fees may apply.",
+      "benefitType": "free_item",
+      "purchaseRequired": true,
+      "valueCents": null,
+      "claimType": "signup",
+      "tags": [
+        "signup-bonus",
+        "bakery",
+        "dessert"
+      ],
+      "source": {
+        "url": "https://www.cinnabon.com/offers"
+      },
+      "redemptionUrl": "https://www.cinnabon.com/rewards",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/cinnabon-welcome-bonbites-f3cee197bce4.jpg",
+      "addedAt": "2026-12-19",
+      "verification": {
+        "status": "published",
+        "lastVerifiedAt": "2026-12-19"
+      },
+      "availability": {
+        "type": "ongoing",
         "isRecurring": false
       },
       "geo": {
@@ -6098,7 +6302,7 @@
         "color": "#00582C",
         "logoUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/logos/caribou.png"
       },
-      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/coffee-6388b637fb64.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/caribou-signup-drink-31fc3878ed82.jpg",
       "redemptionUrl": "https://www.cariboucoffee.com/caribou-perks/",
       "valueCents": null,
       "verification": {
@@ -6137,7 +6341,7 @@
         "color": "#F26522",
         "logoUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/logos/tropical-smoothie.png"
       },
-      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/smoothie-aadf7c70b52d.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/tropical-smoothie-signup-smoothie-3b54677297b4.jpg",
       "redemptionUrl": "https://www.tropicalsmoothiecafe.com/rewards",
       "valueCents": null,
       "verification": {
@@ -6215,7 +6419,7 @@
         "color": "#00558C",
         "logoUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/logos/einstein-bros.png"
       },
-      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/coffee-6388b637fb64.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/Andrewegao/c4f8d9e1a3b7c2f6@master/v2/images/einstein-bros-member-coffee-6bbc9e50c918.jpg",
       "redemptionUrl": "https://www.einsteinbros.com/rewards/",
       "valueCents": null,
       "verification": {
@@ -6361,5 +6565,5 @@
       }
     }
   ],
-  "revision": 6
+  "revision": 7
 }
